@@ -25,4 +25,4 @@ print("Memory address of height:", id(height))
 print("Memory address of favourite number:", id(favourite_number))
 
 
-print("\nThank you for using the Personal Data Collector! 😊")
+print("\nThank you for using the Personal Data Collector! ")
